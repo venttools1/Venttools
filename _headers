@@ -29,3 +29,25 @@ https://:project.pages.dev/*
 
 https://:branch.:project.pages.dev/*
   X-Robots-Tag: noindex, nofollow
+
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+/fire-damper-opening-calculator/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, follow
+
+/guides/fire-damper-opening-setting-out/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, follow
+
+/guides/fire-damper-installation-qa-checklist/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, follow
+
+/engineering
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, follow

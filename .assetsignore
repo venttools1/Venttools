@@ -4,3 +4,13 @@ README.md
 wrangler.jsonc
 .gitignore
 *.zip
+assets/fire-damper-card.svg
+assets/site-fire-damper.webp
+data/actionair-engineering-database.json
+data/advanced-air-engineering-database.json
+data/audit-log.json
+data/bsb-engineering-database.json
+data/lindab-engineering-database.json
+data/manufacturer-registry.json
+data/opening-rule-schema.json
+assets/venttools-k-fan-logo.webp

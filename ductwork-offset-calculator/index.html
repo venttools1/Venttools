@@ -6,58 +6,99 @@
 <title>Ductwork Offset Calculator — Straight and Rolled Offsets | VentTools</title><meta name="description" content="Calculate ductwork offset straight length, travel, roll angle and minimum rise using practical circular bend take-offs."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="https://venttools.com/ductwork-offset-calculator/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="VentTools"><meta property="og:title" content="Ductwork Offset Calculator — Straight and Rolled Offsets | VentTools"><meta property="og:description" content="Calculate ductwork offset straight length, travel, roll angle and minimum rise using practical circular bend take-offs."><meta property="og:url" content="https://venttools.com/ductwork-offset-calculator/"><meta property="og:image" content="https://venttools.com/assets/site-offset.webp">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Ductwork Offset Calculator — Straight and Rolled Offsets | VentTools"><meta name="twitter:description" content="Calculate ductwork offset straight length, travel, roll angle and minimum rise using practical circular bend take-offs."><meta name="twitter:image" content="https://venttools.com/assets/site-offset.webp">
-<link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css?v=2.0.8"><link rel="stylesheet" href="/v2.css?v=2.0.8">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ductwork Offset Calculator — Straight and Rolled Offsets | VentTools","url":"https://venttools.com/ductwork-offset-calculator/","description":"Calculate ductwork offset straight length, travel, roll angle and minimum rise using practical circular bend take-offs.","isAccessibleForFree":true,"inLanguage":"en-GB","publisher":{"@type":"Organization","name":"VentTools","url":"https://venttools.com/","logo":{"@type":"ImageObject","url":"https://venttools.com/assets/venttools-k-fan-logo.webp"}}}</script>
+<link rel="icon" href="/icon-192.png?v=2.0.11"><link rel="apple-touch-icon" href="/icon-192.png?v=2.0.11"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css?v=2.0.11"><link rel="stylesheet" href="/v2.css?v=2.0.11">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ductwork Offset Calculator — Straight and Rolled Offsets | VentTools","url":"https://venttools.com/ductwork-offset-calculator/","description":"Calculate ductwork offset straight length, travel, roll angle and minimum rise using practical circular bend take-offs.","isAccessibleForFree":true,"inLanguage":"en-GB","publisher":{"@type":"Organization","name":"VentTools","url":"https://venttools.com/","logo":{"@type":"ImageObject","url":"https://venttools.com/assets/venttools-badge.webp"}}}</script>
+<link rel="stylesheet" href="/offset-web.css?v=2.0.11">
 </head>
 <body data-page="offset">
 <a class="vt-skip" href="#main-content">Skip to calculator</a>
 <header class="vt-site-header">
   <div class="vt-site-header-inner">
-    <a class="vt-wordmark" href="/" aria-label="VentTools home"><img alt="" height="44" src="/assets/venttools-k-fan-logo.webp" width="44"><span>VENT<span>TOOLS</span></span></a>
+    <a class="vt-wordmark" href="/" aria-label="VentTools home"><img alt="" height="44" src="/assets/venttools-fan.webp" width="44"><span>VENT<span>TOOLS</span></span></a>
     <nav class="vt-main-nav" aria-label="Main navigation">
       <a aria-current="page" href="/ductwork-offset-calculator/">Offset</a>
-      <a  href="/round-rectangular-duct-converter/">Duct converter</a>
-      <a  href="/fire-damper-opening-calculator/">Fire dampers</a>
+      <a  href="/round-rectangular-duct-converter/">Ductulator</a>
+      
       <a href="/guides/">Guides</a>
-      <a class="vt-nav-pack" href="/pack-builder.html">Project Pack</a>
+      
     </nav>
   </div>
 </header>
 <main class="vt-tool-main" id="main-content">
-  <nav class="vt-breadcrumbs" aria-label="Breadcrumb"><a href="/">VentTools</a> / Ductwork Offset Calculator</nav>
-  <header class="vt-tool-hero"><p class="vt-kicker">Free site calculator</p><h1>Ductwork Offset Calculator</h1><p>Calculate the straight cut between two circular bends from the rise, sideways offset, bend angle and duct diameter.</p><div class="vt-tool-trust"><span>Instant result</span><span>Rolled offsets</span><span>Published or measured take-off</span><span>Working shown</span></div></header>
-  <div class="vt-calculator-mount"><section class="page active" id="offset">
-<div class="app-header">
-<button aria-label="Back to home" class="back" onclick="location.href='/'">← Home</button>
-<div class="brand-lockup">
-<img alt="" class="brand-mark" height="40" src="/assets/venttools-k-fan-logo.webp" width="40">
-<div class="brand-copy"><strong>VentTools</strong><span>Offset Calculator</span></div>
-</div>
-</div>
-<div class="page-intro card"><h2>Offset Calculator</h2><p class="sub">Diagram → inputs → cut size</p></div><div class="card"><svg class="diagram" id="diagram" viewbox="0 0 760 360"><defs><marker id="arrow" markerheight="8" markerunits="strokeWidth" markerwidth="8" orient="auto" refx="4" refy="4"><path d="M0,0 L8,4 L0,8 Z" fill="#334155"></path></marker><lineargradient id="ductGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#f3f4f6"></stop><stop offset="50%" stop-color="#cfd5dd"></stop><stop offset="100%" stop-color="#f8fafc"></stop></lineargradient></defs><g id="diagramLayer"></g></svg><div class="note">Schematic centreline diagram — rolled offsets are 3D, so check orientation on site.</div>
-<div class="fitting-chip" id="fittingChip">Fitting style: —</div></div><div class="card"><div class="row"><div><label>Rise / Up (mm)</label><input id="up" min="0" step="1" type="number" value="300"/></div><div><label>Offset / Over (mm)</label><input id="over" min="0" step="1" type="number" value="250"/></div></div><div class="row"><div><label>Bend angle</label><select id="angle"><option value="15">15°</option><option value="22.5">22.5°</option><option value="30">30°</option><option selected="" value="45">45°</option><option value="60">60°</option><option value="90">90°</option><option value="custom">Custom…</option></select><input id="angleCustom" max="89" min="1" step="0.1" style="display:none;margin-top:10px" type="number" value="45"/></div><div><label for="dia">Duct diameter</label><select id="dia"><option value="100">Ø 100 mm</option><option value="125">Ø 125 mm</option><option value="150">Ø 150 mm</option><option value="160">Ø 160 mm</option><option value="200">Ø 200 mm</option><option value="250">Ø 250 mm</option><option value="300">Ø 300 mm</option><option selected="" value="315">Ø 315 mm</option><option value="355">Ø 355 mm</option><option value="400">Ø 400 mm</option><option value="450">Ø 450 mm</option><option value="500">Ø 500 mm</option><option value="560">Ø 560 mm</option><option value="600">Ø 600 mm</option><option value="630">Ø 630 mm</option><option value="710">Ø 710 mm</option><option value="800">Ø 800 mm</option><option value="900">Ø 900 mm</option><option value="1000">Ø 1000 mm</option><option value="1120">Ø 1120 mm</option><option value="1250">Ø 1250 mm</option><option value="custom">Custom size…</option></select><input aria-label="Custom duct diameter in millimetres" id="diaCustom" inputmode="decimal" min="1" step="1" style="display:none;margin-top:10px" type="number" value="315"/><div class="hint">Common site sizes are listed. Choose Custom size for another diameter.</div></div></div><div class="row"><div><label>Minimum straight / swedge limit (mm)</label><input id="minStraight" min="0" step="1" type="number" value="120"/><div class="hint">Warns when opposing bend spigots/swages may meet inside the straight.</div></div><div><label for="bendTakeoffMethod">Bend take-off method</label><select id="bendTakeoffMethod"><option selected="" value="published">Published table where available</option><option value="measured">Measured take-off</option></select><div id="measuredTakeoffWrap" style="display:none;margin-top:10px"><label for="measuredTakeoff">Take-off of one bend (mm)</label><input id="measuredTakeoff" inputmode="decimal" min="0" placeholder="Enter one delivered bend" step="0.1" type="number"/></div><div id="estimateFactorWrap" style="margin-top:10px"><label for="rmFactor">Estimate radius factor (rm)</label><input id="rmFactor" min="0" step="0.01" type="number" value="1.0"/><div class="hint">Used only when the selected diameter and angle are absent from the recorded table.</div></div></div></div></div><div class="card"><div class="results"><div class="tile"><div class="lab">Cut straight between bends</div><div aria-live="polite" class="val" id="straightBig">—</div></div><div class="tile"><div class="lab">Roll angle</div><div aria-live="polite" class="val" id="rollBig">—</div></div></div>
-<div aria-live="polite" class="msg ok" id="msg" role="status"></div>
-<div class="offset-min-grid">
-<div class="offset-min-card">
-<div class="offset-min-label">Minimum rise needed</div>
-<div class="offset-min-value" id="minRiseBig">—</div>
-<div class="offset-min-sub" id="minRiseSub">Based on the current offset / over measurement.</div>
-</div>
-<div class="offset-min-card">
-<div class="offset-min-label">Rise adjustment</div>
-<div class="offset-min-value" id="riseChangeBig">—</div>
-<div class="offset-min-sub" id="riseChangeSub">No adjustment calculated yet.</div>
-</div>
-</div>
-<div class="actions"><button class="action primary" id="copyBtn">Copy result</button><button class="action" id="workingBtn">Show working</button><button class="action" id="resetBtn">Reset</button></div><div class="out" id="out"></div></div></section></div>
+
+  <div class="offset-heading"><h1><img src="/assets/venttools-offset.webp" alt="" width="43" height="43">Ductwork offset</h1><span>Two equal bends</span></div>
+  <div class="offset-workbench" id="offset">
+    <div class="offset-result">
+      <section class="card offset-visual-card" aria-label="Offset result">
+          <div class="drawing-panel">
+            <div id="offsetDiagram" role="img" aria-label="Offset drawing">
+              <canvas id="ductModel" width="720" height="420" aria-hidden="true"></canvas>
+              <svg id="ductAnnotations" viewBox="0 0 360 210" aria-hidden="true"></svg>
+              <span id="drawingPlaceholder" hidden>Check the measurements below</span>
+            </div>
+          </div>
+          <p id="drawingHint"></p>
+          <div class="drawing-tabs" role="group" aria-label="Choose a drawing">
+            <button id="cutView" aria-pressed="true" aria-controls="offsetDiagram" type="button">
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v10H2zM6 7v5m4-5v3m4-3v5m4-5v3"/></svg>Straight cut</span>
+              <strong aria-live="polite" id="straightBig">—</strong>
+            </button>
+            <button id="rollView" aria-pressed="false" aria-controls="offsetDiagram" type="button">
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3 3 19h19M13 19a10 10 0 0 0-3.4-7.5"/><circle cx="19.5" cy="7" r="2"/></svg>Roll angle</span>
+              <strong id="rollBig">—</strong>
+            </button>
+          </div>
+          <div id="offsetMessage" class="status" role="status" aria-live="polite"></div>
+        </section>
+      <p class="drawing-note">Schematic view. Check the bend type and take-off against the fittings on site.</p>
+    </div>
+    <div class="offset-fields">
+      <section class="card form-card measure-card">
+          <h2>Centreline measurements</h2>
+          <div class="field-grid">
+            <label>Rise / up <span>mm</span><input id="up" type="number" inputmode="decimal" min="0" step="1" value="300"></label>
+            <label>Offset / over <span>mm</span><input id="over" type="number" inputmode="decimal" min="0" step="1" value="250"></label>
+            <div><label>Bend angle<select id="angle"><option value="15">15°</option><option value="22.5">22.5°</option><option value="30">30°</option><option value="45" selected>45°</option><option value="60">60°</option><option value="90">90°</option><option value="custom">Custom…</option></select></label><input id="angleCustom" aria-label="Custom angle in degrees" type="number" inputmode="decimal" min="1" max="90" step="0.1" value="45" hidden></div>
+            <div><label>Duct diameter<select id="dia"><option value="100">Ø 100 mm</option><option value="125">Ø 125 mm</option><option value="150">Ø 150 mm</option><option value="160">Ø 160 mm</option><option value="200">Ø 200 mm</option><option value="250">Ø 250 mm</option><option value="300">Ø 300 mm</option><option value="315" selected>Ø 315 mm</option><option value="355">Ø 355 mm</option><option value="400">Ø 400 mm</option><option value="450">Ø 450 mm</option><option value="500">Ø 500 mm</option><option value="560">Ø 560 mm</option><option value="600">Ø 600 mm</option><option value="630">Ø 630 mm</option><option value="710">Ø 710 mm</option><option value="800">Ø 800 mm</option><option value="900">Ø 900 mm</option><option value="1000">Ø 1000 mm</option><option value="1120">Ø 1120 mm</option><option value="1250">Ø 1250 mm</option><option value="custom">Custom…</option></select></label><input id="diaCustom" aria-label="Custom diameter in millimetres" type="number" inputmode="decimal" min="1" step="1" value="315" hidden></div>
+          </div>
+          <label id="tableChoice" hidden><strong id="choiceLabel">Ø250 at 45° · check your bend</strong>
+            <select id="bendSeries">
+              <option value="BFU" selected>Segmented BFU · 104 mm per bend</option>
+              <option value="BU">Pressed BU · 103 mm per bend</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="card form-card">
+          <h2>Bend and fit</h2>
+          <p class="card-copy" id="fittingChip"></p>
+          <label>Bend take-off method<select id="bendTakeoffMethod"><option value="published" selected>Published table where available</option><option value="measured">Measured take-off</option></select></label>
+          <label id="measuredTakeoffWrap" hidden>Take-off per bend <span>mm</span><input id="measuredTakeoff" type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="Measure one bend"></label>
+          <label id="estimateFactorWrap">Estimate radius factor (rm)<input id="rmFactor" type="number" inputmode="decimal" min="0.01" step="0.01" value="1.0"><small>Only used if the exact angle and diameter are absent from the recorded table.</small></label>
+          <label>Minimum straight <span>mm</span><input id="minStraight" type="number" inputmode="decimal" min="0" step="1" value="120"></label>
+        </section>
+      <section class="result-grid">
+          <div class="mini-result"><span>Take-off per bend</span><strong id="takeoffBig">—</strong></div>
+          <div class="mini-result"><span>Travel</span><strong id="travelBig">—</strong></div>
+          <div class="mini-result"><span>Minimum rise</span><strong id="minRiseBig">—</strong><small id="minRiseSub"></small></div>
+          <div class="mini-result"><span>Rise adjustment</span><strong id="riseChangeBig">—</strong><small id="riseChangeSub"></small></div>
+        </section>
+      <div class="offset-actions">
+        <button type="button" id="copyBtn">Copy result</button>
+        <button type="button" id="resetBtn">Reset</button>
+      </div>
+      <div id="copyStatus" role="status"></div>
+      <details class="card working-card" id="workingPanel"><summary>Show working</summary><pre id="offsetWorking"></pre></details>
+    </div>
+  </div>
   <article class="vt-supporting-content">
 <figure class="vt-site-photo"><img alt="Circular spiral ductwork forming a rolled offset between two bends on site" decoding="async" height="882" loading="lazy" src="/assets/site-offset.webp" width="1280"><figcaption>A real circular offset installed on site. The calculator above works from the centreline rise, sideways offset and delivered bend take-offs.</figcaption></figure>
 <section><h2>What the ductwork offset calculator gives you</h2><p>This calculator works out the straight piece required between two equal-angle circular bends. Enter the vertical rise, sideways offset, bend angle and duct diameter. VentTools combines the rise and offset into the true resultant movement, calculates the travel along the offset and removes both bend take-offs to give the straight cut length.</p><p>Rolled offsets are included. The roll angle tells you how the offset sits between horizontal and vertical, while the diagram gives a quick visual check before anything is cut.</p></section>
-<section><h2>How the cut length is calculated</h2><p>The true resultant offset is <strong>R = √(rise² + offset²)</strong>. Travel along the selected bend angle is <strong>T = R ÷ sin(angle)</strong>. The straight is then <strong>L = T − 2l</strong>, where <em>l</em> is the take-off of one bend.</p><p>When the selected diameter and angle match the recorded Lindab pressed or lockseamed bend data, the published whole-millimetre take-off is used. Other combinations are clearly labelled as estimates and use the entered radius factor. Choose Measured take-off for a delivered fitting from another source or with different geometry.</p><p>VentTools is independent and is not affiliated with or endorsed by Lindab. <a href="/guides/bend-takeoff-pressed-lockseamed/">Read why centreline radius does not replace the finished fitting dimension.</a></p></section>
+<section><h2>How the cut length is calculated</h2><p>The true resultant offset is <strong>R = √(rise² + offset²)</strong>. Travel along the selected bend angle is <strong>T = R ÷ sin(angle)</strong>. The straight is then <strong>L = T − 2l</strong>, where <em>l</em> is the take-off of one bend.</p><p>When the selected diameter and angle match the recorded Lindab pressed or lockseamed bend data, the published whole-millimetre take-off is used. For Ø250 at 45°, match the bend series to the delivered fitting. The default segmented BFU uses 104 mm per bend. The pressed BU uses 103 mm. Combinations without a recorded value use the entered radius factor and display an estimate. Choose Measured take-off for a delivered fitting from another source or with different geometry.</p><p>VentTools is independent and is not affiliated with or endorsed by Lindab. <a href="/guides/bend-takeoff-pressed-lockseamed/">Read why centreline radius does not replace the finished fitting dimension.</a></p></section>
 <section class="vt-example"><h2>Worked example</h2><p>For a <strong>300 mm rise</strong>, <strong>250 mm sideways offset</strong>, two <strong>45°</strong> bends and <strong>315 mm duct</strong>, the recorded bend take-off is 130 mm each. The resultant is 390.5 mm, travel is 552.3 mm and the straight cut is <strong>292.3 mm</strong>. The roll angle is 50.2°.</p></section>
 <section><h2>Practical site checks</h2><ul><li>Measure rise and sideways offset between matching duct centrelines.</li><li>Confirm the delivered bend family and take-off before cutting.</li><li>Use the minimum-straight warning to avoid opposing swages or spigots meeting inside the centre piece.</li><li>Rolled offsets need their orientation checked in three dimensions; the screen diagram is schematic.</li><li>Allow separately for any jointing, slip, socket or fabrication practice not represented by the bend take-off.</li></ul></section>
 <section><h2>Limitations</h2><p>The result assumes two bends of the same angle and geometry. It is a cutting and setting-out aid, not a substitute for checking actual fittings. If the calculator labels a take-off as estimated, verify it against the manufacturer’s current data or measure the bend before fabrication.</p></section>
-<section><h2>Related VentTools</h2><div class="vt-related"><a href="/guides/measuring-ductwork-offsets/">How to measure an offset →</a><a href="/guides/bend-takeoff-pressed-lockseamed/">Bend take-off guide →</a><a href="/round-rectangular-duct-converter/">Round / rectangular duct converter →</a><a href="/fire-damper-opening-calculator/">Fire damper opening calculator →</a></div></section></article>
+<section><h2>Related VentTools</h2><div class="vt-related"><a href="/guides/measuring-ductwork-offsets/">How to measure an offset →</a><a href="/guides/bend-takeoff-pressed-lockseamed/">Bend take-off guide →</a><a href="/round-rectangular-duct-converter/">Round / rectangular duct converter →</a></div></section></article>
 </main>
 <div aria-label="Cookie choices" aria-live="polite" class="cookie-banner" hidden id="cookieBanner" role="dialog">
   <div class="cookie-banner-copy"><strong>Cookie choices</strong><p>VentTools uses essential browser storage. Optional analytics only loads if you choose Accept analytics.</p></div>
@@ -77,9 +118,13 @@
 </div>
 <footer class="vt-site-footer">
   <div class="vt-site-footer-inner">
-    <div><strong class="footer-live-note">VentTools V2.0.8</strong><p>Independent ventilation tools built from site experience.</p><p>Fire-damper results must be checked against the current manufacturer IOM and project fire strategy.</p></div>
+    <div><strong class="footer-live-note">VentTools V2.0.11</strong><p>Independent ventilation tools built from site experience.</p></div>
     <nav class="vt-footer-links" aria-label="Site information">
-      <a href="/guides/">Guides</a><a href="/engineering">Engineering verification</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a><button onclick="openCookiePreferences()" type="button">Cookie preferences</button>
+      <a href="/guides/">Guides</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a><button onclick="openCookiePreferences()" type="button">Cookie preferences</button>
     </nav>
   </div>
-</footer><script src="/script.js?v=2.0.8"></script></body></html>
+</footer><script src="/script.js?v=2.0.11"></script>
+<script src="/calculator-core.js?v=2.0.11"></script>
+<script src="/offset-view.js?v=2.0.11"></script>
+<script src="/offset-web.js?v=2.0.11"></script>
+</body></html>

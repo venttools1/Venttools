@@ -1045,3 +1045,5 @@ button:focus-visible,.toolbtn:focus-visible,input:focus-visible,select:focus-vis
 .fd-calculation-always-visible .fd-build-flow{padding-top:13px}
 .fd-lining-review-note{margin-top:8px;padding:10px 12px;border:1px solid #f1c66a;border-radius:10px;background:#fff7e6;color:#6f4b00;font-weight:800;line-height:1.4}
 @media(max-width:680px){.fd-product-identity{grid-template-columns:1fr}.fd-product-sketch{min-height:112px}}
+
+@media(min-width:880px){.guide-shell #guide-list-heading+.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
