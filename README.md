@@ -1,4 +1,4 @@
-# VentTools 2.0.12
+# VentTools 2.0.11
 
 The public calculators are the [ductwork offset calculator](https://venttools.com/ductwork-offset-calculator/) and the [ductulator](https://venttools.com/round-rectangular-duct-converter/). Both run in the browser. The Android project is separate.
 
@@ -47,16 +47,3 @@ The existing Cloudflare Worker `venttools1` serves static assets from the reposi
 After release, reopen the site online and verify the version in the footer. Check the two calculators, shortcuts, old damper bookmarks, cookie choices and offline mode. Existing home-screen copies may need a refresh. Avoid clearing browser storage to preserve project records. To roll back, revert the release commit and confirm the previous deployment is serving again.
 
 The publisher tag and ads.txt are retained. Ad serving remains disabled.
-
-## Duct fitter’s shop
-
-The [tool guide](https://venttools.com/shop/) has 11 Tooled-Up listings and a link to the Klein UK crimper page. The product choices and drawings are illustrative. The site doesn't take orders, display a fixed price or collect payment. The bookmarks and clipboard work on the current page. The email link opens a draft addressed to info@venttools.com for supplier sponsorship enquiries. It doesn't send any mail automatically.
-
-The initial release uses **ordinary supplier links**. There is no affiliate partner ID, tracking pixel or active commission. The outbound click and sponsorship link events use the existing optional analytics setting. These measure interest only. Use the network report for approved orders.
-
-1. Apply as a publisher for [Tooled-Up on Awin](https://ui.awin.com/merchant-profile/496). Confirm merchant acceptance, permissions for product deep links, approved domains, disclosures, current terms and any restrictions before switching on links. There is no paid search campaign.
-2. Update the privacy and cookie notices for the accepted partner and the consent choices. Set the public publisher number in the publisher constant in shop/shop.js. Keep credentials and private account data out of the repository. Bump the script query and service worker version together.
-3. Test the Ad labels and the independent, initially unchecked Awin option. With that option off, visits still go to the supplier directly. With it on, the eleven eligible links use [Awin deep links](https://success.awin.com/articles/en_US/Knowledge/What-is-deep-linking-and-why-should-I-use-this) with the [consent signal](https://help.awin.com/developers/docs/consent-framework-for-partners). The Klein page is unaffected. Unchecking the option restores direct links.
-4. Validate the encoded targets against Awin’s own link builder and test the destinations in preview before rolling out. Confirm the exact tool variant, NI delivery, kit contents and stock with the supplier when updating entries.
-
-Run `node tests/shop.test.js` to check the catalogue, links, drawings and cached shop assets. On a phone, try each filter, save tools from two categories, copy the list, remove a tool, follow a copied link, and test with the connection switched off. The supplier links need an internet connection.

@@ -241,12 +241,3 @@ body[data-page=offset] .offset-heading h1{display:flex;align-items:center;gap:10
 @media(max-width:415px){
  .vt-home-hero h1{max-width:9.5em}
 }
-
-/* The shop is a sibling of the calculators. */
-.vt-shop-band h2{color:#fff}
-.vt-shop-band .vt-button{flex:none}
-.vt-kit-mini{display:flex;align-items:center;justify-content:center;flex:none;width:144px;height:85px;border-radius:12px;background:#ecf2f6}
-.vt-kit-mini svg{width:95%;height:auto}
-@media(max-width:740px){.vt-kit-mini{display:none}}
-@media(max-width:560px){.vt-main-nav{grid-template-columns:1fr 1.4fr 1fr .8fr}}
-@media(max-width:360px){.vt-main-nav a{font-size:13px}}
